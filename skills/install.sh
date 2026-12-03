@@ -26,3 +26,4 @@ git clone --depth 1 https://github.com/michailbul/laniameda-skills.git "$TMP/lm"
 git clone --depth 1 https://github.com/agamm/video-agent.git "$TMP/va" >/dev/null 2>&1 && { rm -rf "$DEST/color-grade-luts"; cp -r "$TMP/va/.claude/skills/color-grade" "$DEST/color-grade-luts"; sed -i 's/^name: color-grade$/name: color-grade-luts/' "$DEST/color-grade-luts/SKILL.md"; }
 rm -rf "$TMP"
 python3 -m pip install -q faster-whisper 2>/dev/null && echo "installed faster-whisper (VO timing)" || echo "pip install faster-whisper  # needed for scripts/vo_timing.py"
+rm -rf "$DEST/bashar" && cp -r "$HERE/bashar" "$DEST/" && echo "installed bashar"

@@ -1,0 +1,7 @@
+[
+ {"img": "img/01.jpg", "cam": "pan-left", "wm": "tr"},
+ {"img": "img/02.jpg", "start": "qishlog'iga", "cam": "push"},
+ {"img": "img/03.jpg", "start": "qabristoniga", "cam": "drift"},
+ {"img": "img/04.jpg", "start": "Qabrlarning", "cam": "rise", "wm": "ml"},
+ {"img": "img/05.jpg", "start": "To'rt", "cam": "push", "wm": "ml"}
+]
