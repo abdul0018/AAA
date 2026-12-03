@@ -23,61 +23,6 @@
    "why": "photo card"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/notifications/notification-error-clear.wav",
-   "id": "notification-error-clear",
-   "start": 2.32,
-   "rate": 1.0,
-   "gain_db": -8,
-   "uvo_db": -3,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "not equal slash"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/reverse-whooshes/reverse-whoosh-medium-soft.wav",
-   "id": "reverse-whoosh-medium-soft",
-   "start": 2.051,
-   "rate": 1.0,
-   "gain_db": -6,
-   "uvo_db": -3,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "rewind"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/digital/digital-glitch-subtle.wav",
-   "id": "digital-glitch-subtle",
-   "start": 2.96,
-   "rate": 1.0,
-   "gain_db": -12,
-   "uvo_db": -2,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "scan lines"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/data/data-countup-short.wav",
-   "id": "data-countup-short",
-   "start": 3.08,
-   "rate": 1.0,
-   "gain_db": -10,
-   "uvo_db": -2,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "year rolls back"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/data/data-number-land.wav",
-   "id": "data-number-land",
-   "start": 3.569,
-   "rate": 1.0,
-   "gain_db": -6,
-   "uvo_db": -2,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "2010 lands"
-  },
-  {
    "file": "/root/.claude/skills/sfx-kit/sounds/swipes/swipe-medium-soft.wav",
    "id": "swipe-medium-soft",
    "start": 4.47,
@@ -199,8 +144,8 @@
    "why": "magnifier"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/mechanical/mechanical-shutter-light.wav",
-   "id": "mechanical-shutter-light",
+   "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-small-in.wav",
+   "id": "pop-small-in",
    "start": 13.14,
    "rate": 1.0,
    "gain_db": -10,
@@ -221,8 +166,8 @@
    "why": "photo flies out"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/mechanical/mechanical-shutter-light.wav",
-   "id": "mechanical-shutter-light",
+   "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-small-in.wav",
+   "id": "pop-small-in",
    "start": 13.54,
    "rate": 1.0,
    "gain_db": -10,
@@ -243,8 +188,8 @@
    "why": "photo flies out"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/mechanical/mechanical-shutter-light.wav",
-   "id": "mechanical-shutter-light",
+   "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-small-in.wav",
+   "id": "pop-small-in",
    "start": 13.94,
    "rate": 1.0,
    "gain_db": -10,
@@ -265,8 +210,8 @@
    "why": "photo flies out"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/mechanical/mechanical-shutter-light.wav",
-   "id": "mechanical-shutter-light",
+   "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-small-in.wav",
+   "id": "pop-small-in",
    "start": 14.34,
    "rate": 1.0,
    "gain_db": -10,
@@ -285,17 +230,6 @@
    "trim": 0.0,
    "max_len": null,
    "why": "photo flies out"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-large-bubble.wav",
-   "id": "pop-large-bubble",
-   "start": 13.769,
-   "rate": 1.0,
-   "gain_db": -7,
-   "uvo_db": -2,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "faqat rasm chip"
   },
   {
    "file": "/root/.claude/skills/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
@@ -452,17 +386,6 @@
    "why": "money counter"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/money/money-register.wav",
-   "id": "money-register",
-   "start": 22.387,
-   "rate": 1.0,
-   "gain_db": -4,
-   "uvo_db": -3,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "ka-ching"
-  },
-  {
    "file": "/root/.claude/skills/sfx-kit/sounds/money/money-coins-pour.wav",
    "id": "money-coins-pour",
    "start": 22.0,
@@ -472,17 +395,6 @@
    "trim": 0.0,
    "max_len": null,
    "why": "notes falling"
-  },
-  {
-   "file": "/root/.claude/skills/sfx-kit/sounds/impacts/impact-medium-firm.wav",
-   "id": "impact-medium-firm",
-   "start": 23.088,
-   "rate": 1.0,
-   "gain_db": -5,
-   "uvo_db": -3,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "SOTILDI stamp"
   },
   {
    "file": "/root/.claude/skills/sfx-kit/sounds/whooshes/whoosh-fast-soft.wav",
@@ -639,17 +551,6 @@
    "why": "person pops"
   },
   {
-   "file": "/root/.claude/skills/sfx-kit/sounds/data/data-number-land.wav",
-   "id": "data-number-land",
-   "start": 26.029,
-   "rate": 1.0,
-   "gain_db": -4,
-   "uvo_db": -2,
-   "trim": 0.0,
-   "max_len": null,
-   "why": "13 lands"
-  },
-  {
    "file": "/root/.claude/skills/sfx-kit/sounds/pops/pop-medium-in.wav",
    "id": "pop-medium-in",
    "start": 26.859,
@@ -692,6 +593,105 @@
    "trim": 0.0,
    "max_len": null,
    "why": "comment CTA"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/buzzer.mp3",
+   "id": "trend-buzzer",
+   "start": 2.37,
+   "rate": 1.0,
+   "gain_db": -2,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "wrong-answer buzzer on \"bolmagan\""
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/rewind.mp3",
+   "id": "trend-rewind",
+   "start": 2.68,
+   "rate": 1.0,
+   "gain_db": -3,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": 1.5,
+   "why": "record-scratch rewind to 2010"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/boom.mp3",
+   "id": "trend-boom",
+   "start": 3.58,
+   "rate": 1.0,
+   "gain_db": -6,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": 1.6,
+   "why": "vine-boom bass hit as 2010 lands"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/shutter.mp3",
+   "id": "trend-shutter",
+   "start": 13.1,
+   "rate": 1.0,
+   "gain_db": -6,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "phone camera clicks: everyone posts photos"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/alert.mp3",
+   "id": "trend-alert",
+   "start": 13.73,
+   "rate": 1.0,
+   "gain_db": -6,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "\"faqat rasm!\" alert"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/kaching.mp3",
+   "id": "trend-kaching",
+   "start": 22.43,
+   "rate": 1.0,
+   "gain_db": -1,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "ka-ching on 1 milliard"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/anvil.mp3",
+   "id": "trend-anvil",
+   "start": 23.1,
+   "rate": 1.0,
+   "gain_db": -5,
+   "uvo_db": -3,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "goofy anvil hit on SOTILDI stamp"
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/dundun.mp3",
+   "id": "trend-dundun",
+   "start": 25.32,
+   "rate": 1.0,
+   "gain_db": -9,
+   "uvo_db": -5,
+   "trim": 0.0,
+   "max_len": 3.0,
+   "why": "dun-dun-dunn sting for \"only 13\""
+  },
+  {
+   "file": "/tmp/claude-0/-home-user-AAA/5b7eb2fc-4723-5fb5-a4da-00cee673d087/scratchpad/insta/public/tsfx/hohh.mp3",
+   "id": "trend-hohh",
+   "start": 27.12,
+   "rate": 1.0,
+   "gain_db": -2,
+   "uvo_db": -1,
+   "trim": 0.0,
+   "max_len": null,
+   "why": "crowd \"hohh\" reaction"
   }
  ]
 }

@@ -6,7 +6,10 @@ Kinetic motion-graphics reel, drawn entirely in Remotion (no generated images).
   Word timings come from faster-whisper (medium), hand-aligned to the script (`words.json`).
 - **Scenes:** IG ≠ photo → rewind to 2010 / Kevin Systrom / Burbn → check-in map → everyone posts photos →
   features stripped, only photo left → 18 months → Facebook, $1 000 000 000 → 13 employees (≈ $77 mln each) → screen-time CTA.
-- **Sound:** 63 cues from the SFX Kit (`build_cues.py`) and a soft music bed, mixed by `pro_mix.py` to -14 LUFS.
+- **Handle:** @smm.abdulbosit.
+- **Sound:** SFX Kit cues plus trending reel sounds from Epidemic Sound (licensed, via Higgsfield; `public/tsfx/`, not committed):
+  meme buzzer, record-scratch rewind, vine-boom-style bass hit, phone shutter clicks, alert, ka-ching, goofy anvil,
+  dun-dun-dunn sting and a crowd "hohh". Cues in `build_cues.py`; a soft music bed; mixed by `pro_mix.py` to -14 LUFS.
 
 Facts: Burbn → Instagram, launched in October 2010; Facebook bought it in April 2012 for $1 billion; it had 13 employees then
 (Britannica, TechCrunch, TheNextWeb).
