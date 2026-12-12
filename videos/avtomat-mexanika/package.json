@@ -1,0 +1,24 @@
+{
+  "name": "avtomat-mexanika",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render AvtoReel out/silent.mp4 --codec=h264 --crf=17 --muted --gl=angle"
+  },
+  "dependencies": {
+    "remotion": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/media": "4.0.540",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.170.0",
+    "@react-three/fiber": "8.18.0",
+    "@remotion/three": "4.0.540"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/react": "18.3.12",
+    "@types/three": "0.170.0"
+  }
+}
